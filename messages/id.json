@@ -5,6 +5,14 @@
   "common": {
     "close": "Tutup"
   },
+  "apiErrors": {
+    "NETWORK_ERROR": "Tidak bisa terhubung ke server. Cek koneksimu.",
+    "NOT_FOUND": "Data tidak ditemukan.",
+    "UNAUTHORIZED": "Silakan masuk terlebih dahulu.",
+    "FORBIDDEN": "Kamu tidak punya akses.",
+    "RATE_LIMITED": "Terlalu banyak permintaan. Coba lagi sebentar.",
+    "UNKNOWN": "Terjadi kesalahan. Coba lagi."
+  },
   "nav": {
     "allProducts": "Semua Produk",
     "allProductsShort": "Produk",
