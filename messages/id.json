@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "description": "Toko online RUANG"
+  },
+  "common": {
+    "close": "Tutup"
+  },
+  "nav": {
+    "allProducts": "Semua Produk",
+    "allProductsShort": "Produk",
+    "homeGoods": "Peralatan Rumah",
+    "clothing": "Pakaian",
+    "bags": "Tas",
+    "shoes": "Sepatu",
+    "stationery": "Alat Tulis",
+    "lifestyle": "Gaya Hidup",
+    "menu": "Menu",
+    "openMenu": "Buka menu"
+  },
+  "search": {
+    "placeholder": "Cari produk...",
+    "label": "Cari produk"
+  },
+  "product": {
+    "addToCart": "Tambah ke Keranjang"
+  },
+  "header": {
+    "wishlist": "Wishlist",
+    "account": "Akun",
+    "themeToggle": "Ganti tema"
+  },
+  "cart": {
+    "title": "Keranjang",
+    "label": "Keranjang, {count} barang"
+  },
+  "footer": {
+    "tagline": "Barang sehari-hari yang dibuat sederhana, tahan lama, dan pas untuk ruang Anda.",
+    "copyright": "© {year} RUANG. Semua harga sudah termasuk pajak.",
+    "contact": {
+      "title": "Kontak",
+      "hours": "Senin-Jumat, 09.00-17.00 WIB"
+    },
+    "help": {
+      "title": "Bantuan",
+      "howToShop": "Cara belanja",
+      "shipping": "Pengiriman & ongkir",
+      "returns": "Pengembalian barang",
+      "trackOrder": "Lacak pesanan"
+    },
+    "policy": {
+      "title": "Kebijakan",
+      "terms": "Syarat & ketentuan",
+      "privacy": "Kebijakan privasi",
+      "returnPolicy": "Kebijakan pengembalian"
+    }
+  }
+}

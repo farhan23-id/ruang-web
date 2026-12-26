@@ -1,11 +1,14 @@
 import { NAV_ITEMS } from "@/lib/nav-items";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import HeaderActions from "./header-actions";
 import Logo from "./logo";
 import MobileMenu from "./mobile-menu";
 import SearchBar from "./search-bar";
 
 function Header() {
+  const t = useTranslations("nav");
+
   return (
     <header className="sticky top-0 z-40 border-b bg-background">
       <div className="container-page flex h-16 items-center gap-4 lg:gap-8">
@@ -18,7 +21,7 @@ function Header() {
               href={item.href}
               className="text-sm whitespace-nowrap text-muted-foreground hover:text-foreground"
             >
-              {item.shortLabel ?? item.label}
+              {t(item.shortLabelKey ?? item.labelKey)}
             </Link>
           ))}
         </nav>

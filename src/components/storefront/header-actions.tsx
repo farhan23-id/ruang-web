@@ -1,13 +1,15 @@
 "use client";
 
+import { Link } from "@/i18n/navigation";
+import { Heart, ShoppingBag, User } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { ThemeToggle } from "../theme-toggle";
-import { Heart, User, ShoppingBag } from "lucide-react";
-import Link from "next/link";
-import { Button } from "../ui/button";
 import { Badge } from "../ui/badge";
+import { Button } from "../ui/button";
 
 function HeaderActions() {
-  const cartCount = 1; // taruh di atas return
+  const cartCount = 1;
+  const t = useTranslations();
 
   return (
     <div className="flex flex-row gap-2">
@@ -17,7 +19,7 @@ function HeaderActions() {
         size="icon"
         nativeButton={false}
         render={<Link href="/wishlist" />}
-        aria-label="Wishlist"
+        aria-label={t("header.wishlist")}
       >
         <Heart />
       </Button>
@@ -26,7 +28,7 @@ function HeaderActions() {
         size="icon"
         nativeButton={false}
         render={<Link href="/account" />}
-        aria-label="Account"
+        aria-label={t("header.account")}
       >
         <User />
       </Button>
@@ -36,7 +38,7 @@ function HeaderActions() {
         className="relative"
         nativeButton={false}
         render={<Link href="/cart" />}
-        aria-label={`Keranjang, ${cartCount} barang`}
+        aria-label={t("cart.label", { count: cartCount })}
       >
         <ShoppingBag />
         {cartCount > 0 && (
