@@ -1,9 +1,9 @@
 export const NAV_ITEMS = [
-  { label: "Semua Produk", shortLabel: "Produk", href: "/products" },
-  { label: "Peralatan Rumah", href: "/products?category=peralatan-rumah" },
-  { label: "Pakaian", href: "/products?category=pakaian" },
-  { label: "Tas", href: "/products?category=tas" },
-  { label: "Sepatu", href: "/products?category=sepatu" },
-  { label: "Alat Tulis", href: "/products?category=alat-tulis" },
-  { label: "Gaya Hidup", href: "/products?category=gaya-hidup" },
+  { labelKey: "allProducts", shortLabelKey: "allProductsShort", href: "/products" },
+  { labelKey: "homeGoods", href: "/products?category=peralatan-rumah" },
+  { labelKey: "clothing", href: "/products?category=pakaian" },
+  { labelKey: "bags", href: "/products?category=tas" },
+  { labelKey: "shoes", href: "/products?category=sepatu" },
+  { labelKey: "stationery", href: "/products?category=alat-tulis" },
+  { labelKey: "lifestyle", href: "/products?category=gaya-hidup" },
 ];
