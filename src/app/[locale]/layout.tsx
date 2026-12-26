@@ -7,6 +7,7 @@ import { getTranslations } from "next-intl/server";
 import { Geist_Mono, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
+import { QueryProvider } from "@/providers/query-provider";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -52,7 +53,7 @@ export default async function RootLayout({ children, params }: Readonly<Props>) 
       <body className="antialiased">
         <NextIntlClientProvider>
           <ThemeProvider>
-            {children}
+            <QueryProvider>{children}</QueryProvider>
             <Toaster position="top-center" />
           </ThemeProvider>
         </NextIntlClientProvider>
