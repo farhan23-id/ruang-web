@@ -1,4 +1,4 @@
-import { ThemeToggle } from "@/components/theme-toggle";
+import { ThemeToggle } from "@/components/shared/theme-toggle";
 
 export default function AuthLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

@@ -3,7 +3,7 @@
 import { Link } from "@/i18n/navigation";
 import { Heart, ShoppingBag, User } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { ThemeToggle } from "../theme-toggle";
+import { ThemeToggle } from "../shared/theme-toggle";
 import { Badge } from "../ui/badge";
 import { Button } from "../ui/button";
 
