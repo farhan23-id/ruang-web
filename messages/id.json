@@ -29,11 +29,18 @@
     "noAccount": "Belum punya akun?",
     "register": "Daftar",
     "backToStore": "Kembali ke storefront",
+    "fullName": "Nama lengkap",
+    "confirmPassword": "Konfirmasi kata sandi",
+    "haveAccount": "Sudah punya akun?",
+    "checkEmail": "Cek emailmu untuk verifikasi, lalu masuk.",
     "errors": {
       "invalidCredentials": "Email atau kata sandi salah.",
       "emailNotConfirmed": "Cek emailmu untuk verifikasi akun.",
       "accountDisabled": "Akun dinonaktifkan.",
-      "unknown": "Gagal masuk. Coba lagi."
+      "unknown": "Gagal masuk. Coba lagi.",
+      "emailTaken": "Email sudah terdaftar.",
+      "weakPassword": "Kata sandi terlalu lemah.",
+      "registerFailed": "Gagal mendaftar. Coba lagi."
     }
   },
   "nav": {
