@@ -13,6 +13,12 @@
     "RATE_LIMITED": "Terlalu banyak permintaan. Coba lagi sebentar.",
     "UNKNOWN": "Terjadi kesalahan. Coba lagi."
   },
+  "validation": {
+    "emailInvalid": "Format email tidak valid",
+    "passwordMin": "Password minimal 8 karakter",
+    "fullNameMin": "Nama minimal 2 karakter",
+    "passwordMismatch": "Konfirmasi password tidak sama"
+  },
   "nav": {
     "allProducts": "Semua Produk",
     "allProductsShort": "Produk",
