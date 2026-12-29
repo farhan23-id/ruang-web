@@ -19,6 +19,17 @@
     "fullNameMin": "Nama minimal 2 karakter",
     "passwordMismatch": "Konfirmasi password tidak sama"
   },
+  "auth": {
+    "email": "Email",
+    "emailPlaceholder": "nama@email.com",
+    "password": "Kata sandi",
+    "forgotPassword": "Lupa password?",
+    "login": "Masuk",
+    "loading": "Memproses...",
+    "noAccount": "Belum punya akun?",
+    "register": "Daftar",
+    "backToStore": "Kembali ke storefront"
+  },
   "nav": {
     "allProducts": "Semua Produk",
     "allProductsShort": "Produk",
