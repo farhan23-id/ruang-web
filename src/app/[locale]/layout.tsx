@@ -1,4 +1,3 @@
-
 import { Toaster } from "@/components/ui/sonner";
 import { routing } from "@/i18n/routing";
 import { QueryProvider } from "@/providers/query-provider";
@@ -9,6 +8,7 @@ import { getTranslations } from "next-intl/server";
 import { Geist_Mono, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
+import { AuthProvider } from "@/providers/auth-provider";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -54,7 +54,9 @@ export default async function RootLayout({ children, params }: Readonly<Props>) 
       <body className="antialiased">
         <NextIntlClientProvider>
           <ThemeProvider>
-            <QueryProvider>{children}</QueryProvider>
+            <QueryProvider>
+              <AuthProvider>{children}</AuthProvider>
+            </QueryProvider>
             <Toaster position="top-center" />
           </ThemeProvider>
         </NextIntlClientProvider>
