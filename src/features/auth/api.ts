@@ -41,3 +41,9 @@ export async function getMe(token: string) {
   const { data } = await apiFetch<Profile>("/api/auth/me", { token });
   return data;
 }
+
+export async function logout() {
+  const supabase = createClient();
+  const { error } = await supabase.auth.signOut({ scope: "local" });
+  if (error) throw error;
+}
