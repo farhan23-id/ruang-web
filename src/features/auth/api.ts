@@ -1,12 +1,15 @@
 import { apiFetch } from "@/lib/api-client";
 import { createClient } from "@/lib/supabase/client";
 import type { LoginInput, RegisterInput } from "./schemas";
+import { useAuthStore } from "@/stores/auth-store";
+import type { Profile } from "@/types/models";
 
 type SupabaseClient = ReturnType<typeof createClient>;
 
 async function syncProfile(supabase: SupabaseClient, token: string) {
   try {
-    await apiFetch("/api/auth/sync", { method: "POST", token });
+    const { data } = await apiFetch<Profile>("/api/auth/sync", { method: "POST", token });
+    useAuthStore.getState().setProfile(data);
   } catch (error) {
     await supabase.auth.signOut();
     throw error;
@@ -32,4 +35,15 @@ export async function registerAccount({ fullName, email, password }: RegisterInp
 
   await syncProfile(supabase, data.session.access_token);
   return "signed-in" as const;
+}
+
+export async function getMe(token: string) {
+  const { data } = await apiFetch<Profile>("/api/auth/me", { token });
+  return data;
+}
+
+export async function logout() {
+  const supabase = createClient();
+  const { error } = await supabase.auth.signOut({ scope: "local" });
+  if (error) throw error;
 }

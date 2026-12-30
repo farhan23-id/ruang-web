@@ -1,11 +1,12 @@
 "use client";
 
 import { Link } from "@/i18n/navigation";
-import { Heart, ShoppingBag, User } from "lucide-react";
+import { Heart, ShoppingBag } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { ThemeToggle } from "../theme-toggle";
+import { ThemeToggle } from "../shared/theme-toggle";
 import { Badge } from "../ui/badge";
 import { Button } from "../ui/button";
+import { UserMenu } from "./user-menu";
 
 function HeaderActions() {
   const cartCount = 1;
@@ -23,15 +24,7 @@ function HeaderActions() {
       >
         <Heart />
       </Button>
-      <Button
-        variant="ghost"
-        size="icon"
-        nativeButton={false}
-        render={<Link href="/account" />}
-        aria-label={t("header.account")}
-      >
-        <User />
-      </Button>
+      <UserMenu />
       <Button
         variant="ghost"
         size="icon"

@@ -65,7 +65,12 @@
   "header": {
     "wishlist": "Wishlist",
     "account": "Akun",
-    "themeToggle": "Ganti tema"
+    "themeToggle": "Ganti tema",
+    "login": "Masuk",
+    "myAccount": "Akun saya",
+    "logout": "Keluar",
+    "register": "Daftar",
+    "guest": "Tamu"
   },
   "cart": {
     "title": "Keranjang",
